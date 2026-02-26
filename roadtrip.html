@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🇲🇦 Maroc Road Trip — 1–5 Martie 2025</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Jost:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --sand: #E8F5E4;
+            --ochre: #7DBE5A;
+            --terra: #4A9E3F;
+            --rust: #2E7A28;
+            --night: #0A1A0A;
+            --dusk: #122010;
+            --sky: #C8A83A;
+            --palm: #A8D878;
+            --cream: #F0FAE8;
+            --gold: #D4AF37;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--night);
+            color: var(--sand);
+            font-family: 'Jost', sans-serif;
+            font-weight: 300;
+            overflow-x: hidden;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            background:
+                radial-gradient(ellipse at 30% 60%, rgba(80, 160, 60, 0.25) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 20%, rgba(212, 175, 55, 0.15) 0%, transparent 50%),
+                linear-gradient(160deg, #0A1A0A 0%, #122010 50%, #050D05 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 60px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 200px;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 200'%3E%3Cpath d='M0,180 Q50,140 100,160 Q150,180 200,150 Q280,100 360,140 Q440,180 520,130 Q600,80 680,120 Q760,160 840,110 Q920,60 1000,100 Q1080,140 1120,120 Q1160,100 1200,110 L1200,200 L0,200Z' fill='%230A1A0A'/%3E%3C/svg%3E") no-repeat bottom;
+            background-size: cover;
+            z-index: 1;
+        }
+
+        /* Stars */
+        .stars {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            overflow: hidden;
+        }
+
+        .star {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            animation: twinkle 3s infinite alternate;
+        }
+
+        @keyframes twinkle {
+            0% {
+                opacity: 0.2;
+                transform: scale(1);
+            }
+
+            100% {
+                opacity: 0.9;
+                transform: scale(1.3);
+            }
+        }
+
+        .flag {
+            font-size: 3rem;
+            margin-bottom: 16px;
+            animation: fadeDown 1s ease;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3.5rem, 10vw, 8rem);
+            font-weight: 900;
+            color: var(--gold);
+            line-height: 0.9;
+            letter-spacing: -2px;
+            animation: fadeDown 1s ease 0.2s both;
+        }
+
+        .hero h1 span {
+            display: block;
+            font-style: italic;
+            font-size: 0.45em;
+            color: var(--sand);
+            letter-spacing: 8px;
+            font-weight: 400;
+            margin-bottom: 4px;
+        }
+
+        .hero-sub {
+            margin-top: 24px;
+            font-size: 1rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--ochre);
+            animation: fadeDown 1s ease 0.4s both;
+        }
+
+        .route-pills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 32px;
+            animation: fadeDown 1s ease 0.6s both;
+        }
+
+        .route-pills span {
+            background: rgba(125, 190, 90, 0.15);
+            border: 1px solid rgba(125, 190, 90, 0.4);
+            color: var(--sand);
+            padding: 6px 16px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+        }
+
+        @keyframes fadeDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* STAYS OVERVIEW */
+        .section {
+            padding: 80px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: var(--gold);
+            text-align: center;
+            margin-bottom: 48px;
+            letter-spacing: 2px;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 2px;
+            background: var(--ochre);
+            margin: 12px auto 0;
+        }
+
+        .stays-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .stay-card {
+            background: linear-gradient(135deg, rgba(18, 32, 16, 0.8), rgba(10, 26, 10, 0.9));
+            border: 1px solid rgba(125, 190, 90, 0.25);
+            border-radius: 16px;
+            padding: 28px 24px;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .stay-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(125, 190, 90, 0.6);
+        }
+
+        .stay-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 80px;
+            height: 80px;
+            background: radial-gradient(circle at top right, rgba(125, 190, 90, 0.1), transparent 70%);
+        }
+
+        .stay-night {
+            font-size: 0.75rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--ochre);
+            margin-bottom: 8px;
+        }
+
+        .stay-location {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--sand);
+            margin-bottom: 6px;
+        }
+
+        .stay-type {
+            font-size: 0.85rem;
+            color: rgba(245, 230, 200, 0.6);
+            margin-bottom: 12px;
+        }
+
+        .stay-price {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: var(--gold);
+        }
+
+        .stay-price span {
+            font-size: 0.75rem;
+            font-weight: 300;
+            color: rgba(245, 230, 200, 0.5);
+        }
+
+        .stay-stars {
+            color: var(--gold);
+            font-size: 0.85rem;
+            margin-top: 4px;
+        }
+
+        /* DAYS TIMELINE */
+        .days-section {
+            padding: 40px 20px 80px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .day-block {
+            margin-bottom: 60px;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .day-block.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .day-header {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 20px;
+            align-items: center;
+            margin-bottom: 32px;
+        }
+
+        .day-number {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .day-1 .day-number {
+            background: linear-gradient(135deg, #4A9E3F, #2E7A28);
+            color: white;
+        }
+
+        .day-2 .day-number {
+            background: linear-gradient(135deg, #7DBE5A, #4A9E3F);
+            color: var(--night);
+        }
+
+        .day-3 .day-number {
+            background: linear-gradient(135deg, #D4AF37, #9B8020);
+            color: var(--night);
+        }
+
+        .day-4 .day-number {
+            background: linear-gradient(135deg, #2E7A28, #1A4A16);
+            color: white;
+        }
+
+        .day-5 .day-number {
+            background: linear-gradient(135deg, #C8A83A, #8B7020);
+            color: var(--night);
+        }
+
+        .day-info h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.3rem, 3vw, 1.8rem);
+            color: var(--sand);
+            line-height: 1.2;
+        }
+
+        .day-info .day-date {
+            font-size: 0.8rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--ochre);
+            margin-bottom: 4px;
+        }
+
+        /* TIMELINE */
+        .timeline {
+            padding-left: 84px;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 32px;
+            top: 0;
+            bottom: 0;
+            width: 1px;
+            background: linear-gradient(to bottom, rgba(125, 190, 90, 0.5), rgba(125, 190, 90, 0.05));
+        }
+
+        .event {
+            display: grid;
+            grid-template-columns: 70px 1fr;
+            gap: 16px;
+            margin-bottom: 24px;
+            position: relative;
+        }
+
+        .event::before {
+            content: '';
+            position: absolute;
+            left: -53px;
+            top: 6px;
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: var(--ochre);
+            box-shadow: 0 0 8px rgba(125, 190, 90, 0.5);
+        }
+
+        .event-time {
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+            color: var(--ochre);
+            font-weight: 500;
+            padding-top: 4px;
+            text-align: right;
+        }
+
+        .event-content {
+            background: rgba(18, 32, 16, 0.5);
+            border: 1px solid rgba(125, 190, 90, 0.15);
+            border-radius: 12px;
+            padding: 14px 18px;
+        }
+
+        .event-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1rem;
+            color: var(--sand);
+            margin-bottom: 4px;
+        }
+
+        .event-content p {
+            font-size: 0.85rem;
+            color: rgba(245, 230, 200, 0.65);
+            line-height: 1.6;
+        }
+
+        .tip-box {
+            margin-top: 20px;
+            background: rgba(74, 127, 165, 0.1);
+            border-left: 3px solid var(--sky);
+            border-radius: 0 12px 12px 0;
+            padding: 16px 20px;
+            font-size: 0.85rem;
+            color: rgba(245, 230, 200, 0.75);
+            line-height: 1.6;
+        }
+
+        .tip-box strong {
+            color: var(--sky);
+            display: block;
+            margin-bottom: 4px;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .special-box {
+            margin-top: 20px;
+            background: linear-gradient(135deg, rgba(125, 190, 90, 0.12), rgba(30, 80, 25, 0.12));
+            border: 1px solid rgba(125, 190, 90, 0.3);
+            border-radius: 12px;
+            padding: 20px;
+            font-size: 0.85rem;
+            color: rgba(245, 230, 200, 0.75);
+            line-height: 1.6;
+        }
+
+        .special-box strong {
+            color: var(--gold);
+            display: block;
+            margin-bottom: 6px;
+            font-size: 1rem;
+        }
+
+        /* BIRTHDAY BANNER */
+        .birthday-banner {
+            background: linear-gradient(135deg, rgba(125, 190, 90, 0.2), rgba(155, 58, 30, 0.2));
+            border: 1px solid rgba(125, 190, 90, 0.4);
+            border-radius: 16px;
+            padding: 20px 28px;
+            text-align: center;
+            margin-bottom: 36px;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            font-style: italic;
+            color: var(--gold);
+        }
+
+        /* BUDGET */
+        .budget-section {
+            background: linear-gradient(135deg, rgba(18, 32, 16, 0.8), rgba(10, 26, 10, 0.9));
+            border-radius: 20px;
+            padding: 40px;
+            margin: 40px 20px;
+            max-width: 1100px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .budget-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin-top: 32px;
+        }
+
+        .budget-item {
+            background: rgba(125, 190, 90, 0.06);
+            border: 1px solid rgba(125, 190, 90, 0.15);
+            border-radius: 12px;
+            padding: 18px;
+        }
+
+        .budget-item .label {
+            font-size: 0.8rem;
+            color: rgba(245, 230, 200, 0.5);
+            margin-bottom: 4px;
+        }
+
+        .budget-item .ron {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--sand);
+        }
+
+        .budget-item .eur {
+            font-size: 0.8rem;
+            color: var(--ochre);
+        }
+
+        .budget-total {
+            background: linear-gradient(135deg, rgba(125, 190, 90, 0.2), rgba(155, 58, 30, 0.15));
+            border: 1px solid rgba(125, 190, 90, 0.4);
+            border-radius: 12px;
+            padding: 18px;
+            grid-column: 1 / -1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .budget-total .label {
+            font-size: 1rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--ochre);
+        }
+
+        .budget-total .amount {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--gold);
+        }
+
+        /* TIPS */
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            margin-top: 32px;
+        }
+
+        .tip-card {
+            background: rgba(18, 32, 16, 0.5);
+            border: 1px solid rgba(125, 190, 90, 0.15);
+            border-radius: 14px;
+            padding: 24px;
+        }
+
+        .tip-card .tip-icon {
+            font-size: 1.8rem;
+            margin-bottom: 12px;
+        }
+
+        .tip-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1rem;
+            color: var(--gold);
+            margin-bottom: 8px;
+        }
+
+        .tip-card p {
+            font-size: 0.83rem;
+            color: rgba(245, 230, 200, 0.6);
+            line-height: 1.6;
+        }
+
+        /* WEATHER */
+        .weather-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 32px;
+            justify-content: center;
+        }
+
+        .weather-item {
+            background: rgba(18, 32, 16, 0.5);
+            border: 1px solid rgba(125, 190, 90, 0.15);
+            border-radius: 12px;
+            padding: 20px 24px;
+            text-align: center;
+            min-width: 150px;
+        }
+
+        .weather-item .loc {
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--ochre);
+            margin-bottom: 6px;
+        }
+
+        .weather-item .temp {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: var(--sand);
+        }
+
+        .weather-item .note {
+            font-size: 0.75rem;
+            color: rgba(245, 230, 200, 0.5);
+            margin-top: 4px;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 60px 20px;
+            background: var(--night);
+            border-top: 1px solid rgba(125, 190, 90, 0.1);
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-style: italic;
+            color: var(--ochre);
+        }
+
+        footer p {
+            font-family: 'Jost', sans-serif;
+            font-size: 0.8rem;
+            color: rgba(245, 230, 200, 0.3);
+            margin-top: 8px;
+            letter-spacing: 3px;
+        }
+
+        /* BOOKINGS */
+        .booking-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 16px;
+            margin-top: 24px;
+        }
+
+        .booking-item {
+            background: rgba(30, 80, 25, 0.1);
+            border: 1px solid rgba(30, 80, 25, 0.3);
+            border-radius: 12px;
+            padding: 18px 20px;
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+
+        .booking-item .icon {
+            font-size: 1.4rem;
+            flex-shrink: 0;
+        }
+
+        .booking-item h4 {
+            font-size: 0.9rem;
+            color: var(--sand);
+            margin-bottom: 3px;
+        }
+
+        .booking-item p {
+            font-size: 0.78rem;
+            color: rgba(245, 230, 200, 0.5);
+            line-height: 1.5;
+        }
+
+        .urgent {
+            color: var(--terra);
+            font-size: 0.7rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        @media (max-width: 600px) {
+            .timeline {
+                padding-left: 50px;
+            }
+
+            .timeline::before {
+                left: 20px;
+            }
+
+            .event::before {
+                left: -31px;
+            }
+
+            .event {
+                grid-template-columns: 55px 1fr;
+                gap: 10px;
+            }
+
+            .day-header {
+                gap: 14px;
+            }
+
+            .day-number {
+                width: 50px;
+                height: 50px;
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="stars" id="stars"></div>
+        <div style="position:relative;z-index:2;">
+            <div class="flag">🇲🇦</div>
+            <h1><span>Road Trip</span>MAROC</h1>
+            <div class="hero-sub">1 – 5 Martie 2025</div>
+            <div class="route-pills">
+                <span>✈️ Marrakech</span>
+                <span>🏔️ Tizi n'Tichka</span>
+                <span>🏛️ Aït Benhaddou</span>
+                <span>🏜️ Gorges Dadès</span>
+                <span>🌊 Todra</span>
+                <span>⭐ Zagora Sahara</span>
+                <span>💦 Cascadele Ouzoud</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CAZĂRI -->
+    <div class="section">
+        <h2 class="section-title">🏨 Sumar Cazări</h2>
+        <div class="stays-grid">
+            <div class="stay-card">
+                <div class="stay-night">Noapte 1–2 Martie</div>
+                <div class="stay-location">Marrakech</div>
+                <div class="stay-type">Riad în Medina</div>
+                <div class="stay-price">150 lei <span>/ noapte</span></div>
+            </div>
+            <div class="stay-card">
+                <div class="stay-night">Noapte 2–3 Martie</div>
+                <div class="stay-location">Gorges Dadès</div>
+                <div class="stay-type">Dar Ahlam Dadès</div>
+                <div class="stay-price">150 lei <span>/ noapte</span></div>
+                <div class="stay-stars">⭐ 4.9 — 1.449 recenzii</div>
+            </div>
+            <div class="stay-card" style="border-color:rgba(125,190,90,0.5);">
+                <div class="stay-night">Noapte 3–4 Martie 🎂</div>
+                <div class="stay-location">Zagora — Sahara</div>
+                <div class="stay-type">Cort de lux în deșert</div>
+                <div class="stay-price">150 lei <span>/ noapte</span></div>
+                <div class="stay-stars" style="color:var(--gold);">✨ Ziua de naștere!</div>
+            </div>
+            <div class="stay-card">
+                <div class="stay-night">Noapte 4–5 Martie</div>
+                <div class="stay-location">Marrakech</div>
+                <div class="stay-type">Riad în Medina</div>
+                <div class="stay-price">150 lei <span>/ noapte</span></div>
+            </div>
+        </div>
+        <div
+            style="text-align:center;margin-top:24px;font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--ochre);">
+            Total cazări: <strong style="color:var(--gold);">600 lei (~120 EUR)</strong>
+        </div>
+    </div>
+
+    <!-- DAYS TIMELINE -->
+    <div class="days-section">
+        <h2 class="section-title">📅 Program Zi cu Zi</h2>
+
+        <!-- DAY 1 -->
+        <div class="day-block day-1" id="day1">
+            <div class="day-header">
+                <div class="day-number">1</div>
+                <div class="day-info">
+                    <div class="day-date">Vineri, 1 Martie</div>
+                    <h2>✈️ Sosire Marrakech + Seara în Medina</h2>
+                </div>
+            </div>
+            <div class="timeline">
+                <div class="event">
+                    <div class="event-time">17:00</div>
+                    <div class="event-content">
+                        <h3>✈️ Aterizare Marrakech Menara Airport</h3>
+                        <p>Check-in rapid la riad. Lasă bagajele, freshen up.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">18:30</div>
+                    <div class="event-content">
+                        <h3>🌅 Jemaa el-Fna — Prima seară</h3>
+                        <p>Piața care se trezește la apus. Muzicieni gnaoua, șerpi, dansatori. Atmosfera de care ți se
+                            taie respirația.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">19:30</div>
+                    <div class="event-content">
+                        <h3>🍽️ Cina stradală pe piață</h3>
+                        <p>Pastilla cu pui, Tagine de miel, Suc de portocale proaspăt (5 MAD). Alege standul cu cei mai
+                            mulți localnici.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">21:30</div>
+                    <div class="event-content">
+                        <h3>🕌 Plimbare prin Souks</h3>
+                        <p>Alleyurile din Medina noaptea — mirosuri de condimente, lumânări, prăvălii deschise târziu.
+                        </p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">23:00</div>
+                    <div class="event-content">
+                        <h3>🛏️ Check-in final + somn</h3>
+                        <p>Ziua 2 începe devreme!</p>
+                    </div>
+                </div>
+                <div class="tip-box">
+                    <strong>💡 Sfat Jemaa el-Fna</strong>
+                    Fotografiezi maimuțele sau șerparii? Vor cere bani — fi pregătit cu 10–20 MAD sau refuză politicos.
+                    Nu trebuie să spui "nu mulțumesc" — mergi mai departe.
+                </div>
+            </div>
+        </div>
+
+        <!-- DAY 2 -->
+        <div class="day-block day-2" id="day2">
+            <div class="day-header">
+                <div class="day-number">2</div>
+                <div class="day-info">
+                    <div class="day-date">Sâmbătă, 2 Martie</div>
+                    <h2>🏔️ Atlas → Aït Benhaddou → Ouarzazate → Dadès</h2>
+                </div>
+            </div>
+            <div class="timeline">
+                <div class="event">
+                    <div class="event-time">07:00</div>
+                    <div class="event-content">
+                        <h3>🚗 Plecare din Marrakech</h3>
+                        <p>Mic dejun rapid la riad. Șoferul te preia. Drum prin Munții Atlas pe Tizi n'Tichka.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">09:00</div>
+                    <div class="event-content">
+                        <h3>🏔️ Pasul Tizi n'Tichka (2.260m)</h3>
+                        <p>Oprire foto obligatorie. Cel mai înalt pas rutier din Maroc. Sate berbere agățate pe
+                            versanți, aer curat, vedere spre ambele versante ale Atlasului.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">11:00</div>
+                    <div class="event-content">
+                        <h3>🏛️ Aït Benhaddou — Ksar UNESCO</h3>
+                        <p>Fortăreața din pământ ars din sec. XI. Filmată în Gladiator, Game of Thrones, Lawrence of
+                            Arabia. Urcă până în vârf pentru panoramă completă. ~45 min vizită.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">13:00</div>
+                    <div class="event-content">
+                        <h3>🎬 Ouarzazate — Kasbah Taourirt</h3>
+                        <p>Oprire scurtă în "Hollywood-ul Africii". Intrare 20 MAD. Prânz în cafenea locală cu vedere la
+                            kasbah.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">16:30</div>
+                    <div class="event-content">
+                        <h3>🏜️ Gorges Dadès — CAZARE</h3>
+                        <p>Sosire în defileu. Pereți de rocă roșie de 300m înălțime. Plimbare 1h pe potecă prin defileu
+                            înainte de apus.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">19:00</div>
+                    <div class="event-content">
+                        <h3>🍽️ Cina la hotel</h3>
+                        <p>Dar Ahlam Dadès Hotel — tagine de miel cu legume berbere la șemineu. 80–120 MAD extra.</p>
+                    </div>
+                </div>
+                <div class="special-box">
+                    <strong>🏨 Cazare Noaptea 2 — Dar Ahlam Dadès ⭐4.9</strong>
+                    Cameră cu vedere la pereții de stâncă. Piscină pe acoperiș, restaurant cu șemineu. ~150 lei
+                </div>
+            </div>
+        </div>
+
+        <!-- DAY 3 -->
+        <div class="day-block day-3" id="day3">
+            <div class="day-header">
+                <div class="day-number">3</div>
+                <div class="day-info">
+                    <div class="day-date">Duminică, 3 Martie 🎂</div>
+                    <h2>🎂 ZIUA DE NAȘTERE — Todra → Zagora → SAHARA!</h2>
+                </div>
+            </div>
+            <div class="birthday-banner">
+                🎂 LA MULȚI ANI! Noaptea asta o petreci în Sahara sub cerul plin de stele 🌟
+            </div>
+            <div class="timeline">
+                <div class="event">
+                    <div class="event-time">08:00</div>
+                    <div class="event-content">
+                        <h3>🌄 Gorges Todra — Dimineața</h3>
+                        <p>40 min de Dadès. Pereți de calcar de 400m înălțime la 10m distanță unul de altul. Lumina
+                            dimineții filtrată prin defileu este magică. Plimbare 1h pe patul râului.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">10:30</div>
+                    <div class="event-content">
+                        <h3>🌴 Drum spre sud prin Valea Draa</h3>
+                        <p>Peisaj care se transformă treptat: munți → câmpii pietroase → oaze de palmieri.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">13:00</div>
+                    <div class="event-content">
+                        <h3>🌿 Panorama Valea Draa (Agdz)</h3>
+                        <p>Oprire 20 min la punctul panoramic. 2 milioane de palmieri în vale. Una din cele mai frumoase
+                            vederi din Maroc.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">15:30</div>
+                    <div class="event-content">
+                        <h3>🏜️ Tinfou Dunes — Prima dună Sahara</h3>
+                        <p>Primele dune de nisip adevărat înainte de Zagora. Oprire foto — palmieri în față, dune în
+                            spate.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">17:00</div>
+                    <div class="event-content">
+                        <h3>🏕️ Zagora — Check-in camp deșert</h3>
+                        <p>Campul te primește cu ceai de mentă. Depui bagajele în cortul de lux.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">17:30</div>
+                    <div class="event-content">
+                        <h3>🐪 Cămilă la apus — BIRTHDAY RIDE</h3>
+                        <p>Urcă pe cămilă și mergi pe dune spre apusul de soare. Ghidul face fotografii. Priveliștea de
+                            pe dune la apus e de neuitat.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">19:30</div>
+                    <div class="event-content">
+                        <h3>🍽️ Cina Berbere de Ziua ta</h3>
+                        <p>Sub cortul mare al campului. Tagine, cous-cous, salate. Foc de tabără. Muzicieni berberi cu
+                            tobe și nai.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">21:30</div>
+                    <div class="event-content">
+                        <h3>🌟 Stargazing în Sahara</h3>
+                        <p>Fără poluare luminoasă — Calea Lactee vizibilă cu ochiul liber. Cel mai bun cadou de ziua ta.
+                        </p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">06:30+1</div>
+                    <div class="event-content">
+                        <h3>🌅 Răsărit pe dune</h3>
+                        <p>Trezire voluntară la 6:00. Urcă duna din spatele campului. Răsăritul în Sahara e alt nivel.
+                        </p>
+                    </div>
+                </div>
+                <div class="tip-box" style="border-color:var(--gold);background:rgba(125,190,90,0.1);">
+                    <strong style="color:var(--gold);">🏍️ ATV în Zagora</strong>
+                    Operatorul recomandat: Sahara Relax (sahararelax.com) — quad pe dunele Erg Lihoudi. Sesiune 1h
+                    ~200–300 MAD. Rezervă prin campul tău sau direct la sosire.
+                </div>
+            </div>
+        </div>
+
+        <!-- DAY 4 -->
+        <div class="day-block day-4" id="day4">
+            <div class="day-header">
+                <div class="day-number">4</div>
+                <div class="day-info">
+                    <div class="day-date">Luni, 4 Martie</div>
+                    <h2>🏜️ ATV Sahara + Cascadele Ouzoud + Marrakech</h2>
+                </div>
+            </div>
+            <div class="timeline">
+                <div class="event">
+                    <div class="event-time">06:30</div>
+                    <div class="event-content">
+                        <h3>🌅 Răsărit pe dunele Saharei</h3>
+                        <p>Trezire 6:00. Cafea în camp, urcă pe dună. Cel mai frumos răsărit din viața ta — garantat.
+                        </p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">08:00</div>
+                    <div class="event-content">
+                        <h3>🏍️ ATV în deșertul Zagora</h3>
+                        <p>Sesiune 1–2h pe dunele de nisip + teren pietros din jurul Zagora. ~200–300 MAD/persoană.
+                            Cască + ochelari incluși.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">10:30</div>
+                    <div class="event-content">
+                        <h3>🎒 Mic dejun + plecare din camp</h3>
+                        <p>Bagaje în mașină, drum lung spre Marrakech (~5h cu opriri).</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">14:00</div>
+                    <div class="event-content">
+                        <h3>💦 Cascadele Ouzoud — Oprire pe drum</h3>
+                        <p>Cascade de 110m, maimuțe Barbary sălbatice, plimbare cu barca la baza cascadei. ~2h vizită.
+                            Ușor deviere ~45min dar merită total.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">18:30</div>
+                    <div class="event-content">
+                        <h3>🏡 Sosire Marrakech</h3>
+                        <p>Check-in riad. Duș, odihnă 1h.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">20:00</div>
+                    <div class="event-content">
+                        <h3>🍽️ Cina de gală în Marrakech</h3>
+                        <p>Restaurant Le Jardin sau Nomad — terasă cu vedere la Medina, mâncare marocană rafinată.
+                            Rezervă în avans!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DAY 5 -->
+        <div class="day-block day-5" id="day5">
+            <div class="day-header">
+                <div class="day-number">5</div>
+                <div class="day-info">
+                    <div class="day-date">Marți, 5 Martie</div>
+                    <h2>🌿 Jardin Majorelle + Shopping + Zbor 20:00</h2>
+                </div>
+            </div>
+            <div class="timeline">
+                <div class="event">
+                    <div class="event-time">08:00</div>
+                    <div class="event-content">
+                        <h3>🌿 Jardin Majorelle — DEVREME!</h3>
+                        <p>Rezervă OBLIGATORIU online la jardinmajorelle.com înainte de plecare! Dimineața e liniștit și
+                            lumina e perfectă. Grădina lui Yves Saint Laurent — albastru cobalt iconic, cactus,
+                            bougainvillea. ~90 min.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">10:00</div>
+                    <div class="event-content">
+                        <h3>☕ Cafea la Le Jardin Majorelle Café</h3>
+                        <p>Cafenea chiar lângă grădină. Mic dejun marocan.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">11:00</div>
+                    <div class="event-content">
+                        <h3>🛍️ Souks Marrakech — Shopping final</h3>
+                        <p>Ce merită: Ras el Hanout, Argan oil, Ceramică pictată manual, Babouche (papuci berberi),
+                            Bijuterii berbere.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">13:00</div>
+                    <div class="event-content">
+                        <h3>🍽️ Prânz final în Medina</h3>
+                        <p>Café des Épices cu vedere la piața Rahba Kedima — 60–80 MAD/persoană.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">15:00</div>
+                    <div class="event-content">
+                        <h3>📸 Ultimă plimbare + bagaje</h3>
+                        <p>Ultimele poze în Medina, colectezi bagajele de la riad.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">17:30</div>
+                    <div class="event-content">
+                        <h3>🚖 Transfer la Aeroport</h3>
+                        <p>~30 min cu taxi (50–70 MAD) sau ~20 min cu Careem/Bolt. Pleacă devreme pentru check-in
+                            internațional.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="event-time">20:00</div>
+                    <div class="event-content">
+                        <h3>✈️ Zbor înapoi acasă</h3>
+                        <p>La revedere, Maroc! 🇲🇦</p>
+                    </div>
+                </div>
+                <div class="tip-box" style="border-color:var(--terra);background:rgba(30,80,25,0.12);">
+                    <strong style="color:var(--terra);">⚠️ IMPORTANT</strong>
+                    Rezervă Jardin Majorelle ONLINE cu 1–2 săptămâni înainte — se epuizează rapid!
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BUDGET -->
+    <div class="budget-section">
+        <h2 class="section-title" style="margin-bottom:0;">💰 Estimare Buget per persoană</h2>
+        <div class="budget-grid">
+            <div class="budget-item">
+                <div class="label">Cazare (4 nopți)</div>
+                <div class="ron">600 lei</div>
+                <div class="eur">~120 EUR</div>
+            </div>
+            <div class="budget-item">
+                <div class="label">Transport / șofer privat</div>
+                <div class="ron">~750 lei</div>
+                <div class="eur">~150 EUR</div>
+            </div>
+            <div class="budget-item">
+                <div class="label">Mâncare (4 zile)</div>
+                <div class="ron">~600 lei</div>
+                <div class="eur">~120 EUR</div>
+            </div>
+            <div class="budget-item">
+                <div class="label">ATV Zagora</div>
+                <div class="ron">~150 lei</div>
+                <div class="eur">~30 EUR</div>
+            </div>
+            <div class="budget-item">
+                <div class="label">Jardin Majorelle</div>
+                <div class="ron">~100 lei</div>
+                <div class="eur">~20 EUR</div>
+            </div>
+            <div class="budget-item">
+                <div class="label">Intrări culturale</div>
+                <div class="ron">~50 lei</div>
+                <div class="eur">~10 EUR</div>
+            </div>
+            <div class="budget-item">
+                <div class="label">Shopping / suveniruri</div>
+                <div class="ron">~250 lei</div>
+                <div class="eur">~50 EUR</div>
+            </div>
+            <div class="budget-total">
+                <div class="label">Total estimat</div>
+                <div class="amount">~2.500 lei / ~500 EUR</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BOOKINGS -->
+    <div class="section">
+        <h2 class="section-title">📌 De rezervat în avans — OBLIGATORIU</h2>
+        <div class="booking-list">
+            <div class="booking-item">
+                <div class="icon">🌿</div>
+                <div>
+                    <h4>Jardin Majorelle</h4>
+                    <p>jardinmajorelle.com<br>Se epuizează cu săptămâni înainte</p>
+                    <div class="urgent">⚠️ CRITIC</div>
+                </div>
+            </div>
+            <div class="booking-item">
+                <div class="icon">🏕️</div>
+                <div>
+                    <h4>Camp Zagora — Sahara</h4>
+                    <p>Booking.com sau direct<br>Martie e sezon — rezervă 2+ săptămâni</p>
+                    <div class="urgent">⚠️ CRITIC</div>
+                </div>
+            </div>
+            <div class="booking-item">
+                <div class="icon">🏨</div>
+                <div>
+                    <h4>Dar Ahlam Dadès Hotel</h4>
+                    <p>Booking.com<br>Hotel mic, capacitate limitată</p>
+                </div>
+            </div>
+            <div class="booking-item">
+                <div class="icon">🚗</div>
+                <div>
+                    <h4>Șofer privat / tur 3 zile</h4>
+                    <p>Viator sau GetYourGuide<br>"3-day private tour Marrakech Zagora"</p>
+                </div>
+            </div>
+            <div class="booking-item">
+                <div class="icon">🍽️</div>
+                <div>
+                    <h4>Restaurant Le Jardin / Nomad</h4>
+                    <p>Seara de 4 martie<br>Rezervare online în avans</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WEATHER -->
+    <div class="section" style="padding-top:0;">
+        <h2 class="section-title">🌡️ Vremea în Martie</h2>
+        <div class="weather-row">
+            <div class="weather-item">
+                <div class="loc">Marrakech</div>
+                <div class="temp">20–24°C</div>
+                <div class="note">Nopți 10–12°C</div>
+            </div>
+            <div class="weather-item">
+                <div class="loc">Atlas</div>
+                <div class="temp">5–10°C</div>
+                <div class="note">Vânt — strat extra</div>
+            </div>
+            <div class="weather-item">
+                <div class="loc">Dadès / Todra</div>
+                <div class="temp">18–22°C</div>
+                <div class="note">Seri 5–8°C</div>
+            </div>
+            <div class="weather-item" style="border-color:rgba(125,190,90,0.4);">
+                <div class="loc">Zagora / Sahara</div>
+                <div class="temp">25–28°C</div>
+                <div class="note">Nopți 8–10°C<br>Pulover pt foc!</div>
+            </div>
+            <div class="weather-item">
+                <div class="loc">Ouzoud</div>
+                <div class="temp">~22°C</div>
+                <div class="note">Posibil umezeală</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TIPS -->
+    <div class="section" style="padding-top:0;">
+        <h2 class="section-title">💡 Sfaturi Esențiale</h2>
+        <div class="tips-grid">
+            <div class="tip-card">
+                <div class="tip-icon">💵</div>
+                <h3>Moneda</h3>
+                <p>Dirham Marocan (MAD). 1 EUR ≈ 10–11 MAD. Nu poți scoate MAD în afara Marocului.</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon">🤝</div>
+                <h3>Negocierea</h3>
+                <p>OBLIGATORIE în suq-uri. Oferă 40–50% din prețul cerut și negociați până la mijloc.</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon">🚕</div>
+                <h3>Taxiuri</h3>
+                <p>Negociază prețul ÎNAINTE de a urca. Cere contor (compteur) sau preț fix.</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon">📱</div>
+                <h3>Aplicații utile</h3>
+                <p>Maps.me (offline), Google Translate (arabă/franceză), Careem (taxi).</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon">👗</div>
+                <h3>Haine</h3>
+                <p>La moschei — umeri și genunchi acoperiți. Poartă un șal la tine mereu.</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon">💧</div>
+                <h3>Apă</h3>
+                <p>Bea doar apă îmbuteliată (Sidi Ali / Ain Saiss). Spală fructele cu apă îmbuteliată.</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon">🔒</div>
+                <h3>Siguranță</h3>
+                <p>Maroc e sigur pentru turiști. Fii atent la bagaje în suq-urile aglomerate.</p>
+            </div>
+            <div class="tip-card">
+                <div class="tip-icon">🗣️</div>
+                <h3>Limbă</h3>
+                <p>Franceza merge mai bine decât engleza în afara Marrakech-ului.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        🇲🇦 Aventura vieții tale te așteaptă! 🏜️
+        <p>LA MULȚI ANI — UN MAROC DE NEUITAT 🎂</p>
+    </footer>
+
+    <script>
+        // Generate stars
+        const starsEl = document.getElementById('stars');
+        for (let i = 0; i < 80; i++) {
+            const s = document.createElement('div');
+            s.classList.add('star');
+            const size = Math.random() * 2.5 + 0.5;
+            s.style.cssText = `
+      width:${size}px; height:${size}px;
+      top:${Math.random() * 100}%;
+      left:${Math.random() * 100}%;
+      animation-delay:${Math.random() * 4}s;
+      animation-duration:${2 + Math.random() * 3}s;
+    `;
+            starsEl.appendChild(s);
+        }
+
+        // Intersection Observer for fade-in
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    e.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.day-block').forEach(el => observer.observe(el));
+    </script>
+</body>
+
+</html>
